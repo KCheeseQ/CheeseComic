@@ -1,0 +1,44 @@
+{
+  "manga_id": "a-dragonslayers-peerless-regression",
+  "title": "A Dragonslayer’s Peerless Regression",
+  "alternative_title": "The Peerless Regression of the Dragon Slayer / 용살자의 역대급 회귀",
+  "status": "Ongoing",
+  "author": "BlueJaeng-i",
+  "artist": "Studio Maru",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Fantasy",
+    "Regression",
+    "Shounen"
+  ],
+  "type": "Manhwa",
+  "release_year": 2023,
+  "rating": 4.8,
+  "synopsis": "Siegfried, the world's strongest dragon slayer, ultimate champion of humanity, fails to stop the final calamity. As the world crumbles, he opens his eyes only to find himself back in his past, decades before the destruction of the continent. Armed with his future memories, absolute battle knowledge, and peerless regression traits, he sets out to hunt down the dragons early and rewrite the tragic history of mankind.",
+  "cover_url": "https://raw.githubusercontent.com/CheeseComic/storage/main/manga/a-dragonslayers-peerless-regression/cover.jpg",
+  "chapters": [
+    {
+      "chapter_number": 1,
+      "chapter_title": "The Fall and The Return",
+      "images": [
+        "https://raw.githubusercontent.com/CheeseComic/storage/main/manga/a-dragonslayers-peerless-regression/ch-001/001.jpg",
+        "https://raw.githubusercontent.com/CheeseComic/storage/main/manga/a-dragonslayers-peerless-regression/ch-001/002.jpg",
+        "https://raw.githubusercontent.com/CheeseComic/storage/main/manga/a-dragonslayers-peerless-regression/ch-001/003.jpg",
+        "https://raw.githubusercontent.com/CheeseComic/storage/main/manga/a-dragonslayers-peerless-regression/ch-001/004.jpg",
+        "https://raw.githubusercontent.com/CheeseComic/storage/main/manga/a-dragonslayers-peerless-regression/ch-001/005.jpg"
+      ]
+    },
+    {
+      "chapter_number": 2,
+      "chapter_title": "The Weight of Memories",
+      "images": [
+        "https://raw.githubusercontent.com/CheeseComic/storage/main/manga/a-dragonslayers-peerless-regression/ch-002/001.jpg",
+        "https://raw.githubusercontent.com/CheeseComic/storage/main/manga/a-dragonslayers-peerless-regression/ch-002/002.jpg",
+        "https://raw.githubusercontent.com/CheeseComic/storage/main/manga/a-dragonslayers-peerless-regression/ch-002/003.jpg",
+        "https://raw.githubusercontent.com/CheeseComic/storage/main/manga/a-dragonslayers-peerless-regression/ch-002/004.jpg",
+        "https://raw.githubusercontent.com/CheeseComic/storage/main/manga/a-dragonslayers-peerless-regression/ch-002/005.jpg"
+      ]
+    }
+  ]
+}
